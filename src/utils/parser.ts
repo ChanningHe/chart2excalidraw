@@ -29,7 +29,6 @@ export const parseData = (input: string): ChartData => {
 
   const rawData = parsed.data;
   const headers = rawData[0];
-  const categoryHeader = headers[0];
   const seriesHeaders = headers.slice(1);
 
   const categories: string[] = [];
